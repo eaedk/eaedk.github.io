@@ -7,3 +7,6 @@ include: [_pages]
 exclude: [README.md, Gemfile, Gemfile.lock]
 plugins:
   - jekyll-sitemap
+defaults:
+  - scope: { path: "google1250aa210d6afda6.html" }
+    values: { sitemap: false }
