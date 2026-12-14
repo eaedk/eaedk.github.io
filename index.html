@@ -1,25 +1,274 @@
 ---
-layout: home-page
+layout: null
 ---
-{% include calculate_relative_base.html %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Esaïe Alain-Emmanuel KOUPOH, Chief Technology Officer, data &amp; AI</title>
+  <meta name="description" content="CTO of data354 in Abidjan. I lead the teams that design and run data and AI systems for companies and public institutions in West Africa.">
+  <link rel="canonical" href="https://eaedk.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Esaïe Alain-Emmanuel KOUPOH, Chief Technology Officer, data & AI">
+  <meta property="og:description" content="CTO of data354 in Abidjan: data platforms, Generative AI and machine learning for companies and public institutions in West Africa.">
+  <meta property="og:url" content="https://eaedk.github.io/">
+  <meta property="og:image" content="https://eaedk.github.io/assets/home/portrait.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/assets/img/favicon/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Spectral:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/home/home.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Esaïe Alain-Emmanuel KOUPOH",
+    "jobTitle": "Chief Technology Officer",
+    "worksFor": { "@type": "Organization", "name": "data354" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Abidjan", "addressCountry": "CI" },
+    "image": "https://eaedk.github.io/assets/home/portrait.png",
+    "url": "https://eaedk.github.io/",
+    "sameAs": [
+      "https://www.linkedin.com/in/esa%C3%AFe-alain-emmanuel-dina-koupoh-7b974a17a/",
+      "https://github.com/eaedk",
+      "https://huggingface.co/eaedk"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to selected work</a>
 
-<ol class="post-card-box clearfix">
-  {% for post in paginator.posts %}
-  {% include remove_double_slash.html %}
-  <li>
-    <div class="post-card">
-      <a href="{{ post_url }}" title="{{ post.title }}" class="post-card-image" style="background: url('{{ relativebase }}assets/img/{{ post.img }}') center no-repeat; background-size: cover;">
-      </a>
-      <div class="post-card-body">
-        <p class="post-card-title-and-meta">
-          
-          <a href="{{ post_url }}" class="post-card-link">
-          {{ post.title }}
-          </a>
-          {% include post_meta.html type="post-card-meta" date="none" %}
-        </p>
-      </div>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="mark" href="/">Esaïe KOUPOH</a>
+      <nav aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#writing">Writing</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-  </li>
-  {% endfor %}
-</ol>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <img class="portrait" src="/assets/home/portrait.png" alt="Portrait of Esaïe Alain-Emmanuel KOUPOH" width="132" height="132">
+          <h1>Esaïe Alain‑Emmanuel KOUPOH</h1>
+          <p class="role">Chief Technology Officer at data354, Abidjan</p>
+          <p class="lede">I lead the teams that design and run data and AI systems for companies and public institutions in West Africa, from Côte d’Ivoire’s national climate-transparency platform to Generative AI tools that legal and compliance teams use every day.</p>
+          <p class="sub">Seven years in the field, as an AI engineer, a data science educator, a project manager and a lead data scientist, before becoming CTO in October 2025.</p>
+          <ul class="actions">
+            <li><a class="button" href="mailto:emmanuelkoupoh@gmail.com">Email me</a></li>
+            <li><a class="button ghost" href="https://www.linkedin.com/in/esa%C3%AFe-alain-emmanuel-dina-koupoh-7b974a17a/">LinkedIn</a></li>
+            <li><a class="button ghost" href="https://github.com/eaedk">GitHub</a></li>
+            <li><a class="button ghost" href="https://huggingface.co/eaedk">Hugging Face</a></li>
+          </ul>
+        </div>
+
+        <aside class="path" aria-labelledby="path-title">
+          <h2 id="path-title">Path</h2>
+          <ol>
+            <li><span class="year">2019</span><span class="step"><b>Junior data scientist</b> PSNDEA, digital solutions for rural areas, Abidjan</span></li>
+            <li><span class="year">2020</span><span class="step"><b>AI software engineer</b> Baamtu Datamation, Dakar: OCR and NLP in production</span></li>
+            <li><span class="year">2022</span><span class="step"><b>Programme lead, then head of the Data Science Academy</b> Azubi Africa, 700+ trainees</span></li>
+            <li><span class="year">2024</span><span class="step"><b>Data &amp; AI project manager</b> data354, seconded to Orange Côte d’Ivoire</span></li>
+            <li><span class="year">2025</span><span class="step"><b>Lead data scientist &amp; data product manager</b> data354</span></li>
+            <li class="now"><span class="year">2025</span><span class="step"><b>Chief Technology Officer</b> data354, since October</span></li>
+          </ol>
+          <p class="aside-note">Alongside, since 2020: machine learning instructor at the Dakar Institute of Technology.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="work" class="band">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Selected work</h2>
+          <p>Engagements I led or delivered, with what was at stake and what changed.</p>
+        </div>
+        <div class="work">
+          <article>
+            <div class="meta"><span class="client">Ministry of Environment, Côte d’Ivoire</span><span>As CTO, data354</span></div>
+            <div class="body">
+              <h3>National climate transparency system (SNTC)</h3>
+              <p>Côte d’Ivoire reports its climate data under the Paris Agreement’s Enhanced Transparency Framework, but the data sat in scattered sectoral tools. The national platform now collects and validates it to UNFCCC requirements and feeds the official climate portal. Ministry focal points were trained to run it.</p>
+            </div>
+          </article>
+          <article>
+            <div class="meta"><span class="client">GS2E</span><span>2025, as lead data scientist</span></div>
+            <div class="body">
+              <h3>Contract compliance review</h3>
+              <p>Long, heterogeneous contracts were reviewed by hand. An LLM tool now reads each contract PDF, checks it point by point against the client’s internal checklist and returns a compliant or non-compliant assessment in Excel, so reviewers see compliance at a glance.</p>
+            </div>
+          </article>
+          <article>
+            <div class="meta"><span class="client">data354 product</span><span>2025, as lead data scientist</span></div>
+            <div class="body">
+              <h3>alia, a legal assistant that cites its sources</h3>
+              <p>Legal teams lose 8 to 10 hours a week searching scattered texts. alia answers questions on the law of French-speaking Africa in plain language and cites the article and page, so a lawyer checks a source instead of searching for one.</p>
+            </div>
+          </article>
+          <article>
+            <div class="meta"><span class="client">Senegal and Abidjan, with GIZ and EPIC (University of Chicago)</span><span>As CTO, data354</span></div>
+            <div class="body">
+              <h3>Carbon Lens and AQ54, environmental data</h3>
+              <p>Carbon Lens combines satellite imagery, AI and field data to quantify forest carbon; its map is part of Senegal’s national climate reporting and is listed by ITU AI for Good. AQ54 runs 16 air-quality sensors in Abidjan (PM2.5, PM10, CO, NO₂, O₃) with a monitoring platform, now extending with forecasts.</p>
+            </div>
+          </article>
+          <article>
+            <div class="meta"><span class="client">Orange Côte d’Ivoire</span><span>2024–2025, as project manager</span></div>
+            <div class="body">
+              <h3>Decision-support tools and Data Mesh</h3>
+              <p>Four mission-critical tools for distribution monitoring, claims, customer enrolment and SIM stock, with data owned by many teams. 97% of milestones delivered on time, and a domain-oriented Data Mesh model that opened the way to self-service analytics.</p>
+            </div>
+          </article>
+          <article>
+            <div class="meta"><span class="client">A major bank in Côte d’Ivoire</span><span>2025, as lead trainer</span></div>
+            <div class="body">
+              <h3>Building LLM skills in-house</h3>
+              <p>An innovation team wanted to build its own LLM solutions under a bank’s security requirements. Sixty hours for seven data scientists, from language models to agents and RAG, ending with five working prototypes, including a customer assistant and text-to-SQL.</p>
+            </div>
+          </article>
+          <article>
+            <div class="meta"><span class="client">SUCAF Côte d’Ivoire</span><span>2026, as CTO</span></div>
+            <div class="body">
+              <h3>Generative AI for an executive committee</h3>
+              <p>A hands-on programme for the directors of an agro-industrial group: what language models can do, live demonstrations, data risks and governance, and workshops that left each department with an AI opportunity to pursue.</p>
+            </div>
+          </article>
+          <article>
+            <div class="meta"><span class="client">Baamtu Datamation</span><span>2020–2022, as AI software engineer</span></div>
+            <div class="body">
+              <h3>Identity-document OCR in production</h3>
+              <p>Subscriber registration relied on typing in ID cards, passports and handwritten forms. An OCR model for the machine-readable zone of identity documents, and an API that turns forms and passport photos into structured data, served on Azure.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="expertise">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>What I bring</h2>
+        </div>
+        <div class="areas">
+          <div>
+            <h3>Technology leadership</h3>
+            <p>Solution architecture and engineering standards across client projects, team leadership and mentoring, the technical side of proposals, and delivery that holds its dates.</p>
+            <p class="tools">Architecture, Agile delivery, pre-sales, stakeholder management</p>
+          </div>
+          <div>
+            <h3>Generative AI in production</h3>
+            <p>Systems built around how people already work: document checking against a checklist, retrieval with citations, voice assistants, and the evaluation that makes them trustworthy.</p>
+            <p class="tools">LLMs (OpenAI, Azure OpenAI), RAG, agents, LangChain, OCR</p>
+          </div>
+          <div>
+            <h3>Data platforms</h3>
+            <p>Platforms that collect, validate and publish data at national scale, and data ownership models that let analytics scale across teams.</p>
+            <p class="tools">PostgreSQL, Data Mesh, sensors and satellite data, Power BI</p>
+          </div>
+          <div>
+            <h3>Machine learning engineering</h3>
+            <p>Models served as APIs and kept running: forecasting, OCR, NLP datasets, churn prediction and data validation.</p>
+            <p class="tools">Python, PyTorch, scikit-learn, Hugging Face, FastAPI, Docker, CI/CD, Azure, GCP, AWS</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="teaching" class="band">
+      <div class="wrap two-col">
+        <div>
+          <h2>Teaching and community</h2>
+          <p class="lede-small">More than 1,000 professionals trained in AI and data across Africa, from bootcamps and university programmes to a bank’s data science team and an executive committee.</p>
+          <ul class="facts">
+            <li>NVIDIA Deep Learning Institute certified instructor, Fundamentals of Deep Learning (since 2022)</li>
+            <li>Machine learning and computer science instructor, Dakar Institute of Technology (since 2020)</li>
+            <li>Head of the Data Science Academy at Azubi Africa: programmes for 700+ trainees</li>
+            <li>Zindi Country Ambassador for Senegal (volunteer, since 2021)</li>
+            <li>1st place, Zindi UmojaHack Senegal (2020) and GalsenAI Hackathon (2019)</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Open source</h2>
+          <ul class="repos">
+            <li><a href="https://github.com/eaedk/zindi-package">zindi-package</a><span>Join Zindi competitions, download data and submit from Python, the command line, notebooks, R, JavaScript or Rust.</span></li>
+            <li><a href="https://github.com/eaedk/Machine-Learning-Tutorials">Machine-Learning-Tutorials</a><span>Notebooks that walk a beginner through a first machine learning project.</span></li>
+            <li><a href="https://github.com/eaedk/tutorial-Build-API-with-FastAPI">tutorial-Build-API-with-FastAPI</a><span>Serve a trained model as an API, step by step.</span></li>
+            <li><a href="https://github.com/eaedk/python3_lecture">python3_lecture</a><span>The handout I use to teach Python 3.</span></li>
+          </ul>
+          <p class="more"><a href="https://github.com/eaedk?tab=repositories">All repositories on GitHub</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="writing">
+      <div class="wrap two-col">
+        <div>
+          <h2>Writing</h2>
+          <p class="lede-small">Notes from 2021 on neural networks, reinforcement learning and AI and copyright, written while teaching myself and others.</p>
+          <p class="more"><a href="/archive.html">All articles</a></p>
+        </div>
+        <ul class="posts">
+          {% for post in site.posts limit:4 %}
+          <li>
+            <a href="{{ post.url }}">{{ post.title }}</a>
+            <span class="date">{{ post.date | date: "%B %Y" }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <section id="credentials" class="band">
+      <div class="wrap creds">
+        <div>
+          <h2>Education</h2>
+          <ul>
+            <li><b>Master of Science in Artificial Intelligence</b> Dakar Institute of Technology, 2022–2026</li>
+            <li><b>Bachelor in Computer Science, systems and software engineering</b> ESATIC, Abidjan, 2016–2019</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Certifications</h2>
+          <ul>
+            <li><b>Fundamentals of Deep Learning, certified instructor</b> NVIDIA Deep Learning Institute, 2022</li>
+            <li><b>Applied AI with Deep Learning</b> IBM, 2020</li>
+            <li><b>Full Stack Data Science</b> VIVADATA, 2019</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Languages</h2>
+          <ul>
+            <li><b>French</b> native</li>
+            <li><b>English</b> fluent</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Contact</h2>
+        <p>For partnerships, advisory work, speaking or training, write to me.</p>
+      </div>
+      <ul>
+        <li><a href="mailto:emmanuelkoupoh@gmail.com">emmanuelkoupoh@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/esa%C3%AFe-alain-emmanuel-dina-koupoh-7b974a17a/">LinkedIn</a></li>
+        <li><a href="https://github.com/eaedk">GitHub</a></li>
+        <li><a href="https://huggingface.co/eaedk">Hugging Face</a></li>
+      </ul>
+      <p class="fine">Based in Abidjan, Côte d’Ivoire.</p>
+    </div>
+  </footer>
+</body>
+</html>

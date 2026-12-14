@@ -1,6 +1,6 @@
 # Site settings
-title: KOUPOH's Home
-description: 'Tech, Artificial Intelligence trends and concepts made easy.' # this means to ignore newlines until "baseurl:"
+title: Esaïe KOUPOH
+description: 'CTO of data354 in Abidjan: data platforms, Generative AI and machine learning in West Africa.' # this means to ignore newlines until "baseurl:"
 permalink: ':title:output_ext'
 baseurl: "/" # the subpath of your site, e.g. /blog
 url: "https://eaedk.github.io" # the base hostname & protocol for your site, e.g. http://example.com
@@ -24,9 +24,9 @@ logo-dark: "/assets/img/branding/logo.png"
 highlight_theme: syntax-base16.monokai.dark # select a dark theme for the code highlighter if needed
 
 # Author settings
-author: Emmanuel KOUPOH # add your name # With encouragement from Patrick NSUKAMI 
+author: Esaïe Alain-Emmanuel KOUPOH # add your name # With encouragement from Patrick NSUKAMI 
 author-pic: my_face.jpg
-about-author: Engineer, Trainer, Research enthusiast, ML Competitor. Avid learner with diverse interests in coding, machine learning, artificial intelligence and reinforcement learning. 4+ years of experience working in corporations.
+about-author: Chief Technology Officer at data354 in Abidjan. Data platforms, Generative AI and machine learning for companies and public institutions in West Africa; NVIDIA DLI certified instructor.
 
 # Contact links
 email: emmanuelkoupoh@gmail.com # Add your Email address
@@ -49,9 +49,7 @@ comments_curtain: yes # leave empty to show the disqus embed directly
 # analytics: G-R8SZS2YBZK
 # fbadmin: ar.maybach
 
-# Paginate
-paginate: 6
-paginate_path: 'page:num'
+# Pagination is off: the home page is index.html, the article list is archive.html
 words_per_minute: 200
 
 # Build settings

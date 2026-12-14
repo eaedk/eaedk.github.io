@@ -1,15 +1,12 @@
-# Description
-This is the repository of [My Personal Website](https://eaedk.github.io)  using Jekyll and based on a Github webpage template.
+# eaedk.github.io
 
-# Purposes of the website
-This website aims to present my self and also to share knowledges, experiences and opinions about Science, Technology, Programming, Machine Learning and all the related topics I like and I would like to write about.
+Personal site of Esaïe Alain-Emmanuel KOUPOH, served by GitHub Pages (Jekyll): https://eaedk.github.io
 
-# More About this Project
-I created this webpage to have a fancy way of expression and sharing. I have been encouraged by people to start it and a friend of mine, [Patrick Nsukami](https://nskm.xyz/), helped me to setup the project.
+- `index.html` and `assets/home/`: the home page (profile, selected work, teaching, writing, contact). Plain HTML and CSS, no layout.
+- `_posts/`: articles from 2021, listed on `archive.html`; they keep the original blog theme (`_layouts/`, `_includes/`, `assets/css/`).
+- `_pages/privacy-policy.html`, `_pages/terms-of-service.html`: policies of the data354 WhatsApp assistant. Their URLs must not change.
+- `_pages/about.html`: redirects to the home page.
 
-# Acknowledgments
-## My Team
-To my beloved team made of [Dric](https://dric2018.github.io/), [Nazario](https://twitter.com/nzario9) and Me. It's always a pleasure to think, code and have fun with you. Thank you very much for all our adventures.
+Local preview: `bundle exec jekyll serve` (needs Ruby 3 and Jekyll), or open `index.html` through any static server for the home page alone.
 
-## To hidden ones
-To companies and people that helped me and that are still doing for my career in Tech, thank you all. I never forget any opportunities you present me, and also your support.  
+Thanks to [Patrick Nsukami](https://nskm.xyz/) for helping set up the first version, and to [Dric](https://dric2018.github.io/) and [Nazario](https://twitter.com/nzario9).
