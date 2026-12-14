@@ -2,7 +2,7 @@
 
 Personal site of Esaïe Alain-Emmanuel KOUPOH, served by GitHub Pages (Jekyll): https://eaedk.github.io
 
-- `index.html`: the home page (profile, selected work, expertise, teaching, open source, competitions, writing, videos, credentials, contact).
+- `index.html`: the home page (profile, selected work, expertise, teaching, open source, competitions, writing, news, videos, credentials, contact).
 - `_posts/`: articles, listed on `/blog.html` (`_pages/blog.html`) and in `/feed.xml`; layout `_layouts/post.html`.
 - `assets/home/`: shared stylesheet, portrait and icons.
 - `_layouts/page.html`: layout for inner pages; `_layouts/redirect.html` for moved addresses.

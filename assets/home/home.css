@@ -232,3 +232,13 @@ main { flex: 1 0 auto; }
 .talks b a:hover { color: var(--green-dark); text-decoration: underline; }
 @media (max-width: 900px) { .videos { grid-template-columns: 1fr; gap: 28px; } }
 @media (prefers-reduced-motion: reduce) { .videos .thumb img { transition: none; } }
+
+/* in the news */
+.news { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+.news figure { margin: 0; }
+.news img { width: 100%; height: auto; display: block; border-radius: 8px; }
+.news figcaption { margin-top: 12px; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+.news .talks { margin-top: 0; }
+.news .talks li:first-child { border-top: 0; padding-top: 0; }
+.talks span a { font-weight: 500; }
+@media (max-width: 900px) { .news { grid-template-columns: 1fr; gap: 32px; } }
