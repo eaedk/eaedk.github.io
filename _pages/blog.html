@@ -1,0 +1,16 @@
+---
+layout: page
+title: Writing
+description: Notes on building data and AI systems, teaching machine learning and competing in data science.
+permalink: /blog.html
+---
+<p class="doc-lede">Notes on building data and AI systems in West Africa, teaching machine learning, and competing in data science. New articles also arrive by <a href="/feed.xml">RSS</a>.</p>
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li>
+    <span class="date">{{ post.date | date: "%-d %B %Y" }}</span>
+    <a href="{{ post.url }}">{{ post.title }}</a>
+    <p>{{ post.description }}</p>
+  </li>
+  {% endfor %}
+</ul>

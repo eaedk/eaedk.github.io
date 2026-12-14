@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include head.html %}
+  <title>{{ page.title }}, {{ site.author }}</title>
+  <meta name="description" content="{{ page.description }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{ page.title }}">
+  <meta property="og:description" content="{{ page.description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/assets/home/portrait.png">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}","author":{"@type":"Person","name":"{{ site.author }}","url":"{{ site.url }}/"},"mainEntityOfPage":"{{ site.url }}{{ page.url }}"}
+  </script>
+</head>
+<body>
+{% include top.html %}
+  <main class="doc">
+    <article class="wrap doc-wrap">
+      <p class="doc-org"><a href="/blog.html">Writing</a></p>
+      <h1>{{ page.title }}</h1>
+      {% assign words = content | number_of_words %}
+      <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>, {{ words | divided_by: 220 | plus: 1 }} min read</p>
+      <p class="doc-lede">{{ page.description }}</p>
+      <div class="prose">
+{{ content }}
+      </div>
+      <aside class="byline">
+        <img src="/assets/home/portrait.png" alt="" width="64" height="64">
+        <p><b>Esaïe Alain-Emmanuel KOUPOH</b> is CTO of data354 in Abidjan, where he leads the teams that design and run data and AI systems for companies and public institutions in West Africa. <a href="/">More about him</a>.</p>
+      </aside>
+      {% assign others = site.posts | where_exp: "p", "p.url != page.url" %}
+      {% if others.size > 0 %}
+      <section class="more-posts" aria-labelledby="more-title">
+        <h2 id="more-title">More writing</h2>
+        <ul class="posts">
+          {% for p in others limit:3 %}
+          <li><a href="{{ p.url }}">{{ p.title }}</a><span class="date">{{ p.date | date: "%B %Y" }}</span></li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+    </article>
+  </main>
+{% include foot.html %}
+</body>
+</html>

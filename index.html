@@ -21,7 +21,7 @@ layout: null
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Spectral:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/home/home.css">
+  <link rel="stylesheet" href="/assets/home/home.css?v={{ site.time | date: '%s' }}">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -35,7 +35,8 @@ layout: null
     "sameAs": [
       "https://www.linkedin.com/in/esa%C3%AFe-alain-emmanuel-dina-koupoh-7b974a17a/",
       "https://github.com/eaedk",
-      "https://huggingface.co/eaedk"
+      "https://huggingface.co/eaedk",
+      "https://www.youtube.com/@emmanuelkoupoh7979"
     ]
   }
   </script>
@@ -50,6 +51,8 @@ layout: null
         <a href="#work">Work</a>
         <a href="#expertise">Expertise</a>
         <a href="#teaching">Teaching</a>
+        <a href="#writing">Writing</a>
+        <a href="#media">Videos</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -151,6 +154,16 @@ layout: null
             </div>
           </article>
         </div>
+        <div class="also">
+          <h3>Also built</h3>
+          <ul>
+            <li><b>Avia</b>, a voice assistant for cardiovascular care that follows blood pressure, treatment adherence and symptoms through regular phone calls (2025)</li>
+            <li><b>TaxiFlow</b>, hourly demand forecasting to schedule drivers (2025)</li>
+            <li>A Wolof speech collection and labelling tool to build training data for deep learning models (Baamtu)</li>
+            <li>Email classification that triggers ticket actions for an insurer (Baamtu)</li>
+            <li>Detection of cocoa swollen-shoot disease in drone imagery, with an embedded model (2019)</li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -194,24 +207,102 @@ layout: null
             <li>Machine learning and computer science instructor, Dakar Institute of Technology (since 2020)</li>
             <li>Head of the Data Science Academy at Azubi Africa: programmes for 700+ trainees</li>
             <li>Zindi Country Ambassador for Senegal (volunteer, since 2021)</li>
-            <li>1st place, Zindi UmojaHack Senegal (2020) and GalsenAI Hackathon (2019)</li>
           </ul>
         </div>
         <div>
-          <h2>Open source</h2>
-          <ul class="repos">
-            <li><a href="https://github.com/eaedk/zindi-package">zindi-package</a><span>Join Zindi competitions, download data and submit from Python, the command line, notebooks, R, JavaScript or Rust.</span></li>
-            <li><a href="https://github.com/eaedk/Machine-Learning-Tutorials">Machine-Learning-Tutorials</a><span>Notebooks that walk a beginner through a first machine learning project.</span></li>
-            <li><a href="https://github.com/eaedk/tutorial-Build-API-with-FastAPI">tutorial-Build-API-with-FastAPI</a><span>Serve a trained model as an API, step by step.</span></li>
-            <li><a href="https://github.com/eaedk/python3_lecture">python3_lecture</a><span>The handout I use to teach Python 3.</span></li>
+          <h2>Talks and workshops</h2>
+          <ul class="talks">
+            <li><span class="when">Nov 2026</span><span><b>Zindi and Kaggle: discover, take part and perform in data science competitions</b> Webinar for the ENSEA Data Science Club, Abidjan, with Mohamed Tuo</span></li>
+            <li><span class="when">2026</span><span><b>Generative AI for an executive committee</b> A one-day programme for the directors of an agro-industrial group. <a href="/genai-executive-committee.html">How it was designed</a></span></li>
+            <li><span class="when">2025</span><span><b>LLMs, agents and RAG for a bank’s data scientists</b> Sixty hours, five working prototypes</span></li>
+            <li><span class="when">Since 2022</span><span><b>Fundamentals of Deep Learning</b> NVIDIA Deep Learning Institute workshops for universities</span></li>
+            <li><span class="when">2022–2024</span><span><b>Data science programmes</b> Azubi Africa, in Senegal and then across the continent, for students and young professionals</span></li>
           </ul>
-          <p class="more"><a href="https://github.com/eaedk?tab=repositories">All repositories on GitHub</a></p>
         </div>
       </div>
     </section>
 
+    <section id="code">
+      <div class="wrap two-col">
+        <div>
+          <h2>Open source</h2>
+          <ul class="repos">
+            <li><a href="https://github.com/eaedk/zindi-package">zindi-package</a><span>Join Zindi competitions, download data and submit from Python, the command line, notebooks, R, JavaScript or Rust. <a href="/zindi-package.html">Why I rewrote it</a></span></li>
+            <li><a href="https://github.com/eaedk/template-of-ML-API">template-of-ML-API</a><span>The FastAPI structure I give students to serve a trained model. <a href="/notebook-to-api.html">Walkthrough</a></span></li>
+            <li><a href="https://github.com/eaedk/setup-for-a-zindi-challenge">setup-for-a-zindi-challenge</a><span>A starter notebook for a first Zindi competition.</span></li>
+            <li><a href="https://github.com/eaedk/Machine-Learning-Tutorials">Machine-Learning-Tutorials</a><span>Notebooks that walk a beginner through a first machine learning project.</span></li>
+            <li><a href="https://github.com/eaedk/python3_lecture">python3_lecture</a><span>The handout I use to teach Python 3.</span></li>
+            <li><a href="https://huggingface.co/eaedk">Hugging Face Spaces</a><span>Demos used in class: sentiment analysis, agricultural prediction and retrieval-augmented generation APIs, served with FastAPI, Gradio or Docker.</span></li>
+          </ul>
+          <p class="more"><a href="https://github.com/eaedk?tab=repositories">All repositories on GitHub</a></p>
+        </div>
+        <div>
+          <h2>Competitions</h2>
+          <p class="lede-small">Competing is how I learned, and how I still teach. On Zindi: 85 competitions and hackathons, more than 1,100 submissions and a best overall rank of 96th.</p>
+          <ul class="talks">
+            <li><span class="when">2020</span><span><b>1st place, Zindi UmojaHack Senegal</b> Customer churn prediction for Expresso Senegal, solo</span></li>
+            <li><span class="when">2020</span><span><b>3rd place, Spot the Mask</b> Zindi, image classification in 48 hours, team TheCIA</span></li>
+            <li><span class="when">2020</span><span><b>7th place, GIZ Agricultural Keyword Spotter</b> Zindi, spoken keyword recognition, team Wakanda</span></li>
+            <li><span class="when">2019</span><span><b>1st place, GalsenAI Hackathon</b> Delivery time prediction (Sendy challenge)</span></li>
+          </ul>
+          <p class="more"><a href="https://zindi.world/users/eaedk">Profile on Zindi</a></p>
+        </div>
+      </div>
+    </section>
 
-    <section id="credentials">
+    <section id="writing" class="band">
+      <div class="wrap two-col">
+        <div>
+          <h2>Writing</h2>
+          <p class="lede-small">Notes on building data and AI systems that people trust, teaching machine learning, and competing in data science.</p>
+          <p class="more"><a href="/blog.html">All articles</a> <a href="/feed.xml">RSS</a></p>
+        </div>
+        <ul class="posts">
+          {% for post in site.posts limit:4 %}
+          <li>
+            <a href="{{ post.url }}">{{ post.title }}</a>
+            <span class="date">{{ post.date | date: "%B %Y" }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <section id="media">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Talks on video</h2>
+          <p>Meetups, workshops and demos, mostly recorded while teaching.</p>
+        </div>
+        <ul class="videos">
+          <li>
+            <a class="thumb" href="https://www.youtube.com/watch?v=JyRhZmmp-0M"><img src="https://i.ytimg.com/vi/JyRhZmmp-0M/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></a>
+            <a class="vtitle" href="https://www.youtube.com/watch?v=JyRhZmmp-0M">Machine learning classification and regression problems on Zindi</a>
+            <span>GalsenAI meetup, Dakar, March 2023</span>
+          </li>
+          <li>
+            <a class="thumb" href="https://www.youtube.com/watch?v=HSBM2pFCLBI"><img src="https://i.ytimg.com/vi/HSBM2pFCLBI/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></a>
+            <a class="vtitle" href="https://www.youtube.com/watch?v=HSBM2pFCLBI">Question answering over a knowledge graph (Graph RAG)</a>
+            <span>Recap of the data354 challenge, September 2024</span>
+          </li>
+          <li>
+            <a class="thumb" href="https://www.youtube.com/watch?v=zOATudfbnpM"><img src="https://i.ytimg.com/vi/zOATudfbnpM/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></a>
+            <a class="vtitle" href="https://www.youtube.com/watch?v=zOATudfbnpM">Face mask detection with a fine-tuned YOLOv5 model</a>
+            <span>Demo, February 2023</span>
+          </li>
+        </ul>
+        <ul class="talks wide">
+          <li><span class="when">Feb 2024</span><span><b><a href="https://www.youtube.com/watch?v=pxfiRbx_rwk">Meet the Expert: Python</a></b> Questions and answers with Azubi Africa learners</span></li>
+          <li><span class="when">Jun 2023</span><span><b><a href="https://www.youtube.com/watch?v=SXF6gcBk8ZY">How to get started with a classification challenge</a></b> Engineering demo, Azubi Africa Data Science Career Accelerator</span></li>
+          <li><span class="when">Jun 2022</span><span><b><a href="https://sn.linkedin.com/posts/wimlds-dakar_ocr-computervision-naturallanguageprocessing-activity-6946420957158752256-4JXt">Extracting information from a Senegalese identity card</a></b> OCR and NLP workshop with WiMLDS Dakar, Zindi and the Dakar Institute of Technology</span></li>
+          <li><span class="when">Jul 2020</span><span><b><a href="https://www.youtube.com/watch?v=nhMs-FaaOyU">AI Abidjan Developer Conference</a></b> Zindi workshop with Cédric Manouan and Muhamed Tuo, Machine Learning Abidjan</span></li>
+        </ul>
+        <p class="more"><a href="https://www.youtube.com/@emmanuelkoupoh7979">All videos on YouTube</a></p>
+      </div>
+    </section>
+
+
+    <section id="credentials" class="band">
       <div class="wrap creds">
         <div>
           <h2>Education</h2>
@@ -250,6 +341,7 @@ layout: null
         <li><a href="https://www.linkedin.com/in/esa%C3%AFe-alain-emmanuel-dina-koupoh-7b974a17a/">LinkedIn</a></li>
         <li><a href="https://github.com/eaedk">GitHub</a></li>
         <li><a href="https://huggingface.co/eaedk">Hugging Face</a></li>
+        <li><a href="https://www.youtube.com/@emmanuelkoupoh7979">YouTube</a></li>
       </ul>
       <p class="fine">Based in Abidjan, Côte d’Ivoire.</p>
     </div>

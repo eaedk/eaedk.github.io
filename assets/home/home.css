@@ -163,3 +163,72 @@ section[id] { scroll-margin-top: 64px; }
 .contact.small .fine { margin: 0; }
 
 main { flex: 1 0 auto; }
+
+/* also built, talks, competitions */
+.also { margin-top: 36px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 40px; }
+.also h3 { font-size: 1.1rem; }
+.also li { padding: 8px 0 8px 18px; position: relative; color: var(--text); }
+.also li::before { content: ""; position: absolute; left: 2px; top: 18px; width: 6px; height: 6px; border-radius: 50%; background: var(--green); }
+.talks { margin-top: 20px; }
+.talks li { display: grid; grid-template-columns: 92px 1fr; gap: 16px; padding: 12px 0; border-top: 1px solid var(--rule); font-size: .95rem; color: var(--muted); }
+.talks .when { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.talks b { display: block; color: var(--ink); font-weight: 600; font-size: 1rem; }
+.repos span a { font-weight: 500; }
+.more a + a { margin-left: 18px; }
+
+/* blog */
+.post-meta { color: var(--muted); font-size: .95rem; margin-bottom: 18px !important; }
+.doc-org a { text-decoration: none; }
+.prose { font-size: 1.06rem; line-height: 1.7; }
+.prose h2 { font-size: 1.45rem; margin: 40px 0 12px; }
+.prose h3 { margin: 28px 0 8px; }
+.prose p, .prose ul, .prose ol, .prose pre { margin: 0 0 18px; }
+.prose ul, .prose ol { padding-left: 24px; }
+.prose ul { list-style: disc; }
+.prose ol { list-style: decimal; }
+.prose li { margin-bottom: 8px; }
+.prose code { font: .9em/1.5 ui-monospace, "SF Mono", Menlo, Consolas, monospace; background: var(--mist); padding: 1px 5px; border-radius: 4px; }
+.prose pre { background: var(--ink); color: #e6ebf3; padding: 18px 20px; border-radius: 8px; overflow-x: auto; }
+.prose pre code { background: none; padding: 0; color: inherit; font-size: .86rem; }
+.prose .highlight .c, .prose .highlight .c1, .prose .highlight .cm { color: #8d9bb4; font-style: italic; }
+.prose .highlight .k, .prose .highlight .kn, .prose .highlight .kd, .prose .highlight .ow { color: #9fe0c4; }
+.prose .highlight .s, .prose .highlight .s1, .prose .highlight .s2 { color: #ffd2a6; }
+.prose .highlight .mi, .prose .highlight .mf { color: #f3b6a0; }
+.prose .highlight .nf, .prose .highlight .nc { color: #ffffff; font-weight: 600; }
+.prose .highlight .nd { color: #c7b8ff; }
+.byline { display: grid; grid-template-columns: 64px 1fr; gap: 18px; align-items: center; margin-top: 48px; padding: 22px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font-size: .95rem; color: var(--muted); }
+.byline img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; background: var(--mist); }
+.byline b { color: var(--ink); }
+.more-posts { margin-top: 44px; }
+.more-posts h2 { margin: 0 0 12px; font-size: 1.3rem; }
+.post-list { margin-top: 8px; }
+.post-list li { padding: 20px 0; border-top: 1px solid var(--rule); }
+.post-list li:last-child { border-bottom: 1px solid var(--rule); }
+.post-list .date { display: block; color: var(--muted); font-size: .9rem; }
+.post-list a { font-family: var(--serif); font-size: 1.35rem; font-weight: 500; color: var(--ink); text-decoration: none; }
+.post-list a:hover { color: var(--green-dark); text-decoration: underline; }
+.post-list p { margin: 6px 0 0 !important; color: var(--text); }
+
+@media (max-width: 900px) {
+  .also { grid-template-columns: 1fr; gap: 8px; }
+}
+@media (max-width: 480px) {
+  .talks li { grid-template-columns: 1fr; gap: 2px; }
+}
+.doc ul.post-list, .doc ul.posts { list-style: none; padding-left: 0; }
+.doc ul.posts li { margin-bottom: 0; }
+
+/* videos */
+.videos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.videos li { display: flex; flex-direction: column; gap: 6px; }
+.videos .thumb { display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; background: var(--ink); margin-bottom: 8px; }
+.videos .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .25s ease; }
+.videos .thumb:hover img { transform: scale(1.03); }
+.videos .vtitle { font-family: var(--serif); font-size: 1.15rem; font-weight: 500; color: var(--ink); text-decoration: none; line-height: 1.35; }
+.videos .vtitle:hover { color: var(--green-dark); text-decoration: underline; }
+.videos span { color: var(--muted); font-size: .93rem; }
+.talks.wide { margin-top: 40px; }
+.talks b a { color: var(--ink); text-decoration: none; }
+.talks b a:hover { color: var(--green-dark); text-decoration: underline; }
+@media (max-width: 900px) { .videos { grid-template-columns: 1fr; gap: 28px; } }
+@media (prefers-reduced-motion: reduce) { .videos .thumb img { transition: none; } }

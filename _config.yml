@@ -1,12 +1,20 @@
 title: Esaïe Alain-Emmanuel KOUPOH
 description: CTO of data354 in Abidjan. Data platforms, Generative AI and machine learning for companies and public institutions in West Africa.
+author: Esaïe Alain-Emmanuel KOUPOH
 url: "https://eaedk.github.io"
 baseurl: ""
 permalink: ':title:output_ext'
+markdown: kramdown
+highlighter: rouge
 include: [_pages]
 exclude: [README.md, Gemfile, Gemfile.lock]
 plugins:
   - jekyll-sitemap
+  - jekyll-feed
+feed:
+  path: feed.xml
 defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
   - scope: { path: "google1250aa210d6afda6.html" }
     values: { sitemap: false }
