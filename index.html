@@ -15,7 +15,9 @@ layout: null
   <meta property="og:url" content="https://eaedk.github.io/">
   <meta property="og:image" content="https://eaedk.github.io/assets/home/portrait.png">
   <meta name="twitter:card" content="summary">
-  <link rel="icon" href="/assets/img/favicon/favicon.ico">
+  <link rel="icon" href="/assets/home/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/home/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Spectral:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
@@ -48,7 +50,6 @@ layout: null
         <a href="#work">Work</a>
         <a href="#expertise">Expertise</a>
         <a href="#teaching">Teaching</a>
-        <a href="#writing">Writing</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -209,25 +210,8 @@ layout: null
       </div>
     </section>
 
-    <section id="writing">
-      <div class="wrap two-col">
-        <div>
-          <h2>Writing</h2>
-          <p class="lede-small">Notes from 2021 on neural networks, reinforcement learning and AI and copyright, written while teaching myself and others.</p>
-          <p class="more"><a href="/archive.html">All articles</a></p>
-        </div>
-        <ul class="posts">
-          {% for post in site.posts limit:4 %}
-          <li>
-            <a href="{{ post.url }}">{{ post.title }}</a>
-            <span class="date">{{ post.date | date: "%B %Y" }}</span>
-          </li>
-          {% endfor %}
-        </ul>
-      </div>
-    </section>
 
-    <section id="credentials" class="band">
+    <section id="credentials">
       <div class="wrap creds">
         <div>
           <h2>Education</h2>

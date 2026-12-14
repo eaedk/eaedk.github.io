@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include head.html %}
+  <title>{{ page.title }}{% if page.org %}, {{ page.org }}{% else %}, {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
+</head>
+<body>
+{% include top.html %}
+  <main class="doc">
+    <div class="wrap doc-wrap">
+      {% if page.org %}<p class="doc-org">{{ page.org }}</p>{% endif %}
+      <h1>{{ page.title }}</h1>
+      {{ content }}
+    </div>
+  </main>
+  <footer class="contact small">
+    <div class="wrap">
+      <p class="fine"><a href="/">Esaïe Alain-Emmanuel KOUPOH</a>, Abidjan, Côte d’Ivoire.</p>
+    </div>
+  </footer>
+</body>
+</html>
